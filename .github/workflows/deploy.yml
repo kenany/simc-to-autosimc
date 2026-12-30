@@ -24,7 +24,7 @@ jobs:
     - name: Build
       run: npm run build
     - name: Deploy
-      uses: burnett01/rsync-deployments@b8733f9f81fe2d9c29b756e57cd373429be7bae2 # v9
+      uses: burnett01/rsync-deployments@eea155aea7bed53cd41c724362db5d4bb0020653 # v10
       with:
         switches: --exclude='.*' --chmod='a+r' --recursive --delete --checksum --copy-links --verbose --itemize-changes --stats
         path: build/
